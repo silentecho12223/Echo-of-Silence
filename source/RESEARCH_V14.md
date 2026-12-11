@@ -1,0 +1,12 @@
+# v0.0.14 research notes — behavioral reference, not a recreation
+The supplied ROM was run through the already established Snes9x libretro core, reloading three earlier saves. Controller inputs advanced 401 frames in a volcanic room, 246 frames in a metallic room, and 341 frames in an early boss encounter. Frame capture confirmed room contrast, enemies cycling independently, projectiles and a moving large opponent. Audio callback supplied 213782, 131148 and 181795 stereo sample frames respectively; no listening access, so no claim to have heard these sequences. No boss victory during this research pass.
+
+A fourth replay sampled SNES system RAM (131072 bytes) at candidate 16-bit position fields, verified against visible left/right movement. In 8-frame right input intervals, x advanced 128, 131, 138, 158, 180, 202, 224. Reversal gave 232, 225, 205, 183, 161; releasing for 20 frames gave 145. Pose byte changed from 155 to 9 on movement, 10 on reversal, then 2 on release. These are observation-level measurements of one saved room, not a decompilation or official original source analysis. The important principle is state separation, acceleration and carry-through: a smooth response does not require instantaneous stop/reversal. Our physics already interpolates velocity, so this version concentrates on cycle cadence and pose continuity to avoid destabilizing tested jump mechanics.
+
+Application to original game:
+- Readable, intermittent threats within quiet spaces create tension and relief, not nonstop combat. The nave reduces rain and adds a separate boss arrangement.
+- A distinctive landmark becomes a destination. The shore-to-nave crossfade changes palette and spatial scale, with new optional elevated reward.
+- A large opponent's anticipation and exposure windows reward learning rather than button mashing. The Custodian uses its own anatomy, attack patterns, core vulnerability, reflection mechanic and reward.
+- Horizontal motion, weapon aim, recoil and airborne phase are related but need separate state decisions. Matched run/run-fire atlas phases and steady anchors, no abrupt shot-driven aerial apex reset.
+- Collision need not resemble the art: remove collision rendering lines, replace with irregular overlaid rubble and art-only surface jitter.
+- The new cannon is an original synthesized sample with stepped harmonics, quantized crunchy noise, low transient and echo, not extracted console PCM.

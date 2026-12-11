@@ -1,0 +1,206 @@
+Godot 4.7.2 — v0.0.7 quality pass
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS acceleration
+PASS brake
+PASS full jump height 62.7923431396484
+PASS short jump height 24.1731872558594
+PASS coyote jump
+PASS buffered landing jump
+PASS fire
+PASS shield reflection
+PASS running jump across gap x=822.718688964844
+PASS atlas frame count 96
+PASS rain surface contacts 1705 jump and landing audio triggers { "step": 4, "jump_foley": 5, "land_heavy": 1, "land_soft": 3, "shot": 1, "shield_open": 1, "shield_sfx": 1 }
+PASS firing transitions { "fire_seq:1": true, "fire_seq:2": true, "fire_seq:3": true, "fire_seq:4": true, "fire_seq:5": true, "fire_seq:0": true }
+PASS shield deploy, walk, retract 6 / 6 frame states
+PASS weighted landing animation 6 frames
+PASS energy muzzle/bolt progression 12 / 12 distinct states
+PASS energized shield open/live/close 12 / 24 / 12
+PASS quick shield reversal and reflection reaction
+PASS target impact expands, expires and is removed
+PASS athletic descent 3 moving landing 5 poses
+PASS running forward somersault 12 frames; stationary jump and landing preserved
+PASS 1180 rain particles, eight pools, 85 armor/field rain contacts, 112s loop, light and delayed thunder
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ROUTE PASS full room x=2100.37524414062 t=9.16666666666679 hits=4
+
+Xorg virtual graphics attempt: Cannot establish any listening sockets. No runtime visual or audible verification.
+Original stereo soundtrack 112.0s, peak 0.80 FS, RMS 0.119 FS before runtime gain. Original shot .46s peak 0.86 FS; no copied reference audio.
+
+=== 0.0.8 soundtrack-only regression ===
+Original 28 measures, 112.000 s, 32 kHz stereo 16-bit PCM; peak 0.800, RMS 0.12515; circular seam maximum sample step 0.00823. Section RMS 0.0688 / 0.1239 / 0.1650 / 0.0665. MP3 192 kbps. Numerical verification only; no audible playback available.
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS acceleration
+PASS brake
+PASS full jump height 62.7923431396484
+PASS short jump height 24.1731872558594
+PASS coyote jump
+PASS buffered landing jump
+PASS fire
+PASS shield reflection
+PASS running jump across gap x=822.718688964844
+PASS atlas frame count 96
+PASS rain surface contacts 1705 jump and landing audio triggers { "step": 4, "jump_foley": 5, "land_heavy": 1, "land_soft": 3, "shot": 1, "shield_open": 1, "shield_sfx": 1 }
+PASS firing transitions { "fire_seq:1": true, "fire_seq:2": true, "fire_seq:3": true, "fire_seq:4": true, "fire_seq:5": true, "fire_seq:0": true }
+PASS shield deploy, walk, retract 6 / 6 frame states
+PASS weighted landing animation 6 frames
+PASS energy muzzle/bolt progression 12 / 12 distinct states
+PASS energized shield open/live/close 12 / 24 / 12
+PASS quick shield reversal and reflection reaction
+PASS target impact expands, expires and is removed
+PASS athletic descent 3 moving landing 5 poses
+PASS running forward somersault 12 frames; stationary jump and landing preserved
+PASS 1180 rain particles, eight pools, 85 armor/field rain contacts, 112s loop, light and delayed thunder
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ROUTE PASS full room x=2100.37524414062 t=9.16666666666679 hits=4
+
+=== 0.0.11: The Fallen Shore ===
+Godot 4.7.2 headless editor import exit 0, no script errors. All tests and no-jump route exit 0.
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS acceleration
+PASS brake
+PASS full jump height 62.7923431396484
+PASS short jump height 24.1731872558594
+PASS coyote jump
+PASS buffered landing jump
+PASS fire
+PASS shield reflection
+PASS running jump along continuous shore x=822.718688964844
+PASS atlas frame count 160
+PASS rain surface contacts 1764 jump and landing audio triggers { "step": 4, "jump_foley": 5, "land_heavy": 1, "land_soft": 3, "shot": 1, "shield_open": 1, "shield_sfx": 1 }
+PASS firing transitions { "fire_seq:2": true, "fire_seq:3": true, "fire_seq:4": true, "fire_seq:5": true, "fire_seq:6": true, "fire_seq:7": true, "fire_seq:8": true, "fire_seq:9": true, "fire_seq:10": true, "fire_seq:0": true }
+PASS shield deploy, walk, retract 11 / 11 frame states
+PASS weighted landing animation 11 frames
+PASS energy muzzle/bolt progression 12 / 12 distinct states
+PASS energized shield open/live/close 12 / 24 / 12
+PASS quick shield reversal and reflection reaction
+PASS target impact expands, expires and is removed
+PASS athletic descent 4 moving landing 8 poses
+PASS running forward somersault 12 frames; stationary jump and landing preserved
+PASS 1180 rain particles, eleven pools, 121 armor/field rain contacts, 112s loop, light and delayed thunder
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ROUTE PASS no jumps, x=2800.1416015625 t=12.2416666666666 max y=291.217712402344 camera=2239.99979867368 hits=7
+
+=== 0.0.12: The Veilback ===
+Headless Godot 4.7.2. final editor import, test and route exit 0.
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS acceleration
+PASS brake
+PASS full jump height 62.7923431396484
+PASS short jump height 24.1731872558594
+PASS coyote jump
+PASS buffered landing jump
+PASS fire
+PASS shield reflection
+PASS running jump along continuous shore x=822.718688964844
+PASS atlas frame count 184
+PASS rain surface contacts 1758 jump and landing audio triggers { "step": 4, "jump_foley": 5, "land_heavy": 1, "land_soft": 3, "shot": 1, "shield_open": 1, "shield_sfx": 1 }
+PASS firing transitions { "aim_hold:1": true, "aim_hold:2": true, "aim_hold:3": true }
+PASS shield deploy, walk, retract 11 / 11 frame states
+PASS weighted landing animation 11 frames
+PASS energy muzzle/bolt progression 12 / 12 distinct states
+PASS energized shield open/live/close 12 / 24 / 12
+PASS quick shield reversal and reflection reaction
+PASS target impact expands, expires and is removed
+PASS athletic descent 4 moving landing 8 poses
+PASS running forward somersault 12 frames; stationary jump and landing preserved
+PASS 1180 rain particles, eleven pools, 121 armor/field rain contacts, 112s loop, light and delayed thunder
+PASS sustained cannon aim and bent-leg aerial fire 42 frames
+PASS high-detail terrain, motion and measured muzzle anchors
+PASS full-map ground support and distinct upward/diagonal air aim
+Enemy test: hp=0 hits=5 player=(1820.0, 284.0) enemy=(1937.2, 254.0)
+PASS Veilback encounter, telegraph, projectile, actual cannon defeat
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ROUTE PASS no jumps, x=2800.1416015625 t=12.2416666666666 max y=291.217712402344 camera=2239.99979867368 hits=7
+
+=== 0.0.13: Cannon Integrity ===
+Godot 4.7.2 editor import, test and route exit 0. Visual asset review: 32 combat slots; four corrected keyframes, two held replacements. No graphical or audible runtime verification.
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS acceleration
+PASS brake
+PASS full jump height 62.7923431396484
+PASS short jump height 24.1731872558594
+PASS coyote jump
+PASS buffered landing jump
+PASS fire
+PASS shield reflection
+PASS running jump along continuous shore x=822.718688964844
+PASS atlas frame count 184
+PASS rain surface contacts 1758 jump and landing audio triggers { "step": 4, "jump_foley": 5, "land_heavy": 1, "land_soft": 3, "shot": 1, "shield_open": 1, "shield_sfx": 1 }
+PASS firing transitions { "aim_hold:1": true, "aim_hold:2": true, "aim_hold:3": true }
+PASS shield deploy, walk, retract 11 / 11 frame states
+PASS weighted landing animation 11 frames
+PASS energy muzzle/bolt progression 12 / 12 distinct states
+PASS energized shield open/live/close 12 / 24 / 12
+PASS quick shield reversal and reflection reaction
+PASS target impact expands, expires and is removed
+PASS athletic descent 4 moving landing 8 poses
+PASS running forward somersault 12 frames; stationary jump and landing preserved
+PASS 1180 rain particles, eleven pools, 121 armor/field rain contacts, 112s loop, light and delayed thunder
+PASS sustained cannon aim and bent-leg aerial fire 42 frames
+PASS high-detail terrain, motion and measured muzzle anchors
+PASS full-map ground support and distinct upward/diagonal air aim
+Enemy test: hp=0 hits=5 player=(1820.0, 284.0) enemy=(1937.2, 254.0)
+PASS Veilback encounter, telegraph, projectile, actual cannon defeat
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ROUTE PASS no jumps, x=2800.1416015625 t=12.2416666666666 max y=291.217712402344 camera=2239.99979867368 hits=7
+
+=== 0.0.14: The Silent Nave ===
+Godot 4.7.2 headless import and four suites completed. No display or speaker verification.
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS acceleration
+PASS brake
+PASS full jump height 62.7923431396484
+PASS short jump height 24.1731872558594
+PASS coyote jump
+PASS buffered landing jump
+PASS fire
+PASS shield reflection
+PASS running jump along continuous shore x=822.718688964844
+PASS atlas frame count 184
+PASS rain surface contacts 1758 jump and landing audio triggers { "step": 4, "jump_foley": 5, "land_heavy": 1, "land_soft": 3, "shot": 1, "shield_open": 1, "shield_sfx": 1 }
+PASS firing transitions { "aim_hold:1": true, "aim_hold:2": true, "aim_hold:3": true }
+PASS shield deploy, walk, retract 11 / 11 frame states
+PASS weighted landing animation 11 frames
+PASS energy muzzle/bolt progression 12 / 12 distinct states
+PASS energized shield open/live/close 12 / 24 / 12
+PASS quick shield reversal and reflection reaction
+PASS target impact expands, expires and is removed
+PASS athletic descent 4 moving landing 8 poses
+PASS running forward somersault 12 frames; stationary jump and landing preserved
+PASS 1180 rain particles, eleven pools, 121 armor/field rain contacts, 112s loop, light and delayed thunder
+PASS sustained cannon aim and bent-leg aerial fire 42 frames
+PASS high-detail terrain, motion and measured muzzle anchors
+PASS full-map ground support and distinct upward/diagonal air aim
+Enemy test: hp=0 hits=5 player=(1820.0, 284.0) enemy=(1937.2, 254.0)
+PASS Veilback encounter, telegraph, projectile, actual cannon defeat
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ROUTE PASS no jumps, x=2800.1435546875 t=12.2416666666666 max y=291.153900146484 camera=2577.22440553904 hits=7
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS cathedral checkpoint
+CHAPTER boss hp=0 attacks=2 defeated=true suit=76
+CHAPTER PASS
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+CAMPAIGN PASS x=4350.36474609375 time=26.0416666666658 boss attacks=2 suit=76
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+WARNING: 6 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)
+ERROR: 3 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)
+
+Title startup smoke test: no script failure; forced headless exit emitted AudioStream-related resource leak warning (6 instances, 3 resources), persists after explicit stream stop. Interactive shutdown not tested.

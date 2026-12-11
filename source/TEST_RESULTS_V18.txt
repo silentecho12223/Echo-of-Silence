@@ -1,0 +1,28 @@
+Godot 4.7.2 Linux headless; fixed 120 fps, physical input action simulation.
+FINAL FULL-DEEP:
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FULL EXPEDITION PASS crash to Custodian, three reflections, no warp
+PASS nave to cistern using interact input
+PASS upper route physically unreachable with baseline jump
+PASS discovered record and pausable chart
+PASS gallery reached; archive shortcut remains sealed
+Gallery drifter 1: true integrity 100
+PASS gallery guardian and Impulse acquisition; hostile pulses 5
+PASS acquired ability opens previously unreachable terrace via inputs
+PASS archive memory and integrity expansion
+PASS actual shortcut transition
+PASS optional alcove, ordinary cannon blocked, charged blast unlocks reward
+EXPEDITION PASS complete loop, disk save/load, death recovery, visited rooms { "archive": true, "cistern": true, "gallery": true, "shore": true } draw callbacks=10145 simulation time=117.150000000039
+DEEP PASS conduit entered through actual door
+DEEP PASS optional Vessel and Pressure record
+DEEP PASS guardians, salvage collected: 2
+DEEP PASS Weighmaster; returned 3 blocked 8 attacks 3 charged hits 3 waves 1 integrity 140
+DEEP CAMPAIGN PASS drift, bypass, restored houses, distant signal, persistent expanded equipment. Rooms { "archive": true, "cistern": true, "conduit": true, "gallery": true, "houses": true, "shore": true, "weighhouse": true } draw callbacks 23226 HUD draws 27236
+
+PRESENTATION (separate test):
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PRESENTATION PASS progressive text, reveal/advance, acquisition modal freezes input, pause status and damage feedback. HUD draws 261
+
+Verified original outdoor panorama and soundtrack SHA-256 equal v0.0.17.

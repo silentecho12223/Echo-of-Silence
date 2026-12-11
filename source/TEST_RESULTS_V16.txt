@@ -1,0 +1,62 @@
+Echoes of Silence 0.0.16 — Godot 4.7.2 Linux headless
+Import completed without reported errors. Five suites passed.
+
+### v16-test4.log
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS acceleration
+PASS brake
+PASS full jump height 62.7924652099609
+PASS short jump height 24.1732177734375
+PASS coyote jump
+PASS buffered landing jump
+PASS fire
+PASS shield reflection
+PASS running jump along continuous shore x=812.735290527344
+PASS atlas frame count 280
+PASS rain surface contacts 1781 jump and landing audio triggers { "step": 1, "jump_foley": 5, "land_heavy": 1, "land_soft": 3, "shot": 1, "shield_open": 1, "shield_sfx": 1 }
+PASS firing transitions { "aim_hold:1": true, "aim_hold:2": true, "aim_hold:3": true }
+PASS shield deploy, walk, retract 11 / 11 frame states
+PASS weighted landing animation 11 frames
+PASS energy muzzle/bolt progression 12 / 12 distinct states
+PASS energized shield open/live/close 12 / 24 / 12
+PASS quick shield reversal and reflection reaction
+PASS target impact expands, expires and is removed
+PASS athletic descent 4 moving landing 3 poses
+PASS running forward somersault 12 frames; stationary jump and landing preserved
+PASS 1180 rain particles, eleven pools, 117 armor/field rain contacts, 112s loop, light and delayed thunder
+PASS sustained cannon aim and bent-leg aerial fire 42 frames
+PASS high-detail terrain, motion and measured muzzle anchors
+PASS full-map ground support and distinct upward/diagonal air aim
+Enemy test: hp=0 hits=5 player=(1820.0, 284.0) enemy=(1937.2, 254.0)
+PASS Veilback encounter, telegraph, projectile, actual cannon defeat
+
+### v16-route4.log
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ROUTE PASS no jumps, x=2801.0966796875 t=12.2749999999999 max y=291.1845703125 camera=2578.17752984834 hits=7
+
+### v16-chapter4.log
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS cathedral checkpoint
+CHAPTER boss hp=0 attacks=3 defeated=true suit=100
+CHAPTER PASS
+
+### v16-polish4.log
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+POLISH PASS observed poses { "idle": 69, "walk": 120, "run": 296, "run_fire": 125 } planted intervals 411 maximum analytic world slip 0.00000000000011
+POLISH PASS shelter reversible, new audio loaded, 4 gait banks
+POLISH PASS optional upgrade gated by Resonance, acquired on return
+
+### v16-campaign5.log
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+CAMPAIGN PASS x=4350.81787109375 time=32.4166666666655 boss attacks=3 suit=100
+CAMPAIGN PASS return to shore, actual jump and shield activation at (924.3808, 225.9972)
+
+32 distinct PNG SHA-256 hashes for each of run, run_fire, walk, walk_fire.
+Approved score and panorama verified byte-identical to v0.0.15.
+Analytic stance drift is calculated from runtime coordinates before raster frame quantization; not a pixelwise visual measurement.
+No graphical display or audible playback validation. Sound event triggers verified; real mixer audibility not assessed.
